@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погодное приложение с анимациями</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="bg-animate">
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-cloud-sun"></i> Погодное приложение</h1>
+            <p>Узнайте текущую погоду и прогноз на 5 дней</p>
+        </div>
+        
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Введите город..." id="city-input">
+            <button class="search-btn" id="search-btn"><i class="fas fa-search"></i> Поиск</button>
+        </div>
+        
+        <div class="error-message" id="error-message">
+            Город не найден. Пожалуйста, проверьте название и попробуйте снова.
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="loading-spinner"></div>
+            <p>Загрузка данных о погоде...</p>
+        </div>
+        
+        <div class="weather-container" id="weather-container">
+            <div class="current-weather" id="current-weather">
+                <h2 class="city-name" id="city-name">Москва</h2>
+                <p class="date" id="date">Понедельник, 12 апреля 2023</p>
+                <div class="weather-icon">
+                    <i class="fas fa-sun" id="weather-icon"></i>
+                </div>
+                <p class="temp" id="temp">25°C</p>
+                <p class="description" id="description">Солнечно</p>
+                
+                <div class="details">
+                    <div class="detail">
+                        <i class="fas fa-wind"></i>
+                        <p>Ветер</p>
+                        <p id="wind">5 км/ч</p>
+                    </div>
+                    <div class="detail">
+                        <i class="fas fa-tint"></i>
+                        <p>Влажность</p>
+                        <p id="humidity">65%</p>
+                    </div>
+                    <div class="detail">
+                        <i class="fas fa-compress-arrows-alt"></i>
+                        <p>Давление</p>
+                        <p id="pressure">1015 hPa</p>
+                    </div>
+                    <div class="detail">
+                        <i class="fas fa-eye"></i>
+                        <p>Видимость</p>
+                        <p id="visibility">10 км</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="forecast">
+                <h3 class="forecast-title">Прогноз на 5 дней</h3>
+                <div class="forecast-cards" id="forecast-cards">
+                    <!-- Прогноз будет добавлен через JavaScript -->
+                </div>
+            </div>
+            
+            <div class="history">
+                <h3 class="history-title">История поиска</h3>
+                <div class="history-list" id="history-list">
+                    <!-- История будет добавлена через JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts\app.js"></script>
+</body>
+</html>
